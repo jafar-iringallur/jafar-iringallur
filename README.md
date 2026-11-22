@@ -25,7 +25,7 @@ class Jafar extends SeniorDeveloper {
 
     public string $location    = "Kerala, India 🇮🇳";
     public string $experience  = "4+ years";
-    public string $currentRole = "Laravel Developer @ Cloudstack";
+    public string $currentRole = "Senior Software Engineer @ Cloudstack";
 
     public array $strengths = [
         "Backend architecture & API design",
